@@ -1,0 +1,43 @@
+/* Full-screen blue gradient background */
+.blueBackgroundPage {
+    background: linear-gradient(135deg, #0078D4 0%, #004D99 100%) !important;
+}
+
+/* The white login dialog box */
+.loginCardDialog {
+    background-color: #EDF2F7;
+    border-radius: 12px;
+    padding: 3rem 3.5rem;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.4);
+    border-top: 6px solid #0078D4; /* Blue accent line at the top */
+}
+
+/* Typography styling */
+.loginTitle {
+    color: #1A202C;
+    font-weight: 700 !important;
+    font-family: "72", "Arial", sans-serif;
+}
+
+/* Rounded inputs to match design */
+.roundedInput .sapMInputBaseInner {
+    border-radius: 8px !important;
+    border: 1px solid #CBD5E0 !important;
+    padding: 0.5rem !important;
+    background-color: #F7FAFC !important;
+}
+
+/* Button styling */
+.customLoginBtn {
+    border-radius: 8px !important;
+    width: 190px;
+    background-color: transparent !important;
+    border: 1px solid #A0AEC0 !important;
+    color: #2D3748 !important;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.customLoginBtn:hover {
+    background-color: #E2E8F0 !important;
+    border-color: #718096 !important;
+}
